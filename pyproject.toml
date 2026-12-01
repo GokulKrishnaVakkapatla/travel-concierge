@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-concierge"
+version = "1.0.0"
+description = "Budget-aware travel planning with explicit human review"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40,<2", "langgraph>=1.0,<2", "langgraph-checkpoint-sqlite>=3,<4", "crewai>=1.0,<2", "groq>=0.30,<1"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+travel-concierge = "travel_concierge.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
