@@ -1,0 +1,35 @@
+{
+  "trip": {
+    "origin": "Cincinnati",
+    "destination": "Chicago",
+    "departure": "2027-06-01",
+    "returning": "2027-06-04",
+    "travelers": 2,
+    "budget": 2000,
+    "currency": "USD"
+  },
+  "proposal": {
+    "flight": {
+      "price": 490,
+      "currency": "USD",
+      "label": "Demo return flight",
+      "source": "SYNTHETIC DEMO \u2014 not live inventory"
+    },
+    "hotel": {
+      "price": 345,
+      "currency": "USD",
+      "label": "Demo hotel, two guests per room",
+      "source": "SYNTHETIC DEMO \u2014 not live inventory"
+    },
+    "climate": {
+      "summary": "Synthetic mild weather; consult a forecast before departure",
+      "source": "SYNTHETIC DEMO \u2014 not live inventory"
+    },
+    "daily_allowance": 240,
+    "total": 1075,
+    "within_budget": true,
+    "currency": "USD",
+    "attempt": 1,
+    "review": "Estimate includes flights, hotel and USD 40/person/night allowance. Taxes, visas, transfers and availability require manual verification."
+  }
+}
